@@ -1,0 +1,9 @@
+name: ChatListener
+version: '1.0'
+main: friends.chatListener.ChatListener
+api-version: '1.21'
+
+commands:
+  twitch:
+    description: Twitch chat controls.
+    usage: /twitch authorize
